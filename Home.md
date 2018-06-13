@@ -29,3 +29,5 @@
 
 [Besprechungsprotokoll 6](https://docs.google.com/document/d/1H2840ny-vCLxfVf8U_AipldBIRV_fOmMZ9qaNcjmsgs/edit?usp=sharing)
 
+***
+[Präsentation](https://drive.google.com/open?id=1ooLEScMpdKKYDXJmM0t6JpMFRXeWnlwWMHR9VRy9w-I)
