@@ -28,3 +28,4 @@
 [Besprechungsprotokoll 5](https://docs.google.com/document/d/1-Df7Hwr_GrGTPQ5G_0O5x6LjHYti83LQ_LQExZaVxQ0/edit?usp=sharing)
 
 [Besprechungsprotokoll 6](https://docs.google.com/document/d/1H2840ny-vCLxfVf8U_AipldBIRV_fOmMZ9qaNcjmsgs/edit?usp=sharing)
+
